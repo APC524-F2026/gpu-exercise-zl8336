@@ -56,6 +56,7 @@ For full credit, we should be able to run, on adroit:
 module load cudatoolkit/13.0 # < we will try different versions if this one does not work
 git clone {your repository}
 cd {your repository}
+module load cudatoolkit/13.0
 uv sync --group test
 uv run pytest
 ```
